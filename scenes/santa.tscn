@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://byhntbkhsm137"]
+
+[ext_resource type="Script" uid="uid://b1aw6t6jh6sd5" path="res://scripts/santa.gd" id="1_2iawj"]
+[ext_resource type="Texture2D" uid="uid://fg3o0bf5oiv4" path="res://assets/Santa.png" id="1_f1hwm"]
+[ext_resource type="Script" uid="uid://dioyobvqgkujo" path="res://scenes/hair.gd" id="3_3v6sm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k73sm"]
+size = Vector2(20, 16)
+
+[node name="Santa" type="CharacterBody2D" unique_id=2121361129]
+script = ExtResource("1_2iawj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2001865221]
+texture = ExtResource("1_f1hwm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1735089385]
+shape = SubResource("RectangleShape2D_k73sm")
+
+[node name="Hair" type="Node2D" parent="." unique_id=1270889948]
+script = ExtResource("3_3v6sm")

@@ -10,11 +10,12 @@ size = Vector2(20, 16)
 [node name="Santa" type="CharacterBody2D" unique_id=2121361129]
 script = ExtResource("1_2iawj")
 
+[node name="Hair" type="Node2D" parent="." unique_id=1270889948]
+position = Vector2(-1, -6)
+script = ExtResource("3_3v6sm")
+
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2001865221]
 texture = ExtResource("1_f1hwm")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1735089385]
 shape = SubResource("RectangleShape2D_k73sm")
-
-[node name="Hair" type="Node2D" parent="." unique_id=1270889948]
-script = ExtResource("3_3v6sm")

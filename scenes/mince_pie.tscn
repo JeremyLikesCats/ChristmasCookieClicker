@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bmo6al77gb5sn"]
+
+[ext_resource type="Texture2D" uid="uid://b36361c5q72m2" path="res://assets/mince_pie.png" id="1_eyroh"]
+[ext_resource type="Script" uid="uid://bhduumm7s0o25" path="res://scenes/mince_pie.gd" id="1_hatmb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k73sm"]
+size = Vector2(16, 12)
+
+[node name="mince_pie" type="RigidBody2D" unique_id=1520226924 groups=["mince_pie"]]
+collision_layer = 4
+collision_mask = 4294967295
+script = ExtResource("1_hatmb")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1234240527]
+texture = ExtResource("1_eyroh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1352776634]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_k73sm")

@@ -1,11 +1,15 @@
 [gd_scene format=3 uid="uid://cyt0p72nnm7h4"]
 
+[ext_resource type="Script" uid="uid://bilyu8lqevjun" path="res://scripts/main.gd" id="1_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://byhntbkhsm137" path="res://scenes/santa.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://bmo6al77gb5sn" path="res://scenes/mince_pie.tscn" id="2_sugp2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_k73sm"]
 size = Vector2(194, 20)
 
 [node name="Node2D" type="Node2D" unique_id=1120733846]
+script = ExtResource("1_0wfyh")
+mince_pie = ExtResource("2_sugp2")
 
 [node name="Santa" parent="." unique_id=2121361129 instance=ExtResource("1_o5qli")]
 position = Vector2(41, 65)

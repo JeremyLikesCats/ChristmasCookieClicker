@@ -1,13 +1,13 @@
 extends Node2D
 
-const MINCE_PIE_TIME = 0.01
+const MINCE_PIE_TIME = 0.1
 var mince_pie_cooldown = 0
 
 const SPAWN_HEIGHT = -50
 
 @export var mince_pie: PackedScene
 
-var MINCE_PIE_RANGE = [0, 320]
+var MINCE_PIE_RANGE = [9, 311]
 
 var rng = RandomNumberGenerator.new()
 

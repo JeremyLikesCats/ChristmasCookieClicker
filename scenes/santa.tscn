@@ -8,7 +8,7 @@
 size = Vector2(20, 16)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kqcpd"]
-size = Vector2(54, 34)
+size = Vector2(26, 20)
 
 [node name="Santa" type="CharacterBody2D" unique_id=2121361129]
 collision_layer = 2
@@ -29,7 +29,6 @@ shape = SubResource("RectangleShape2D_k73sm")
 collision_mask = 5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CollectionArea" unique_id=2102308145]
-position = Vector2(0, -7)
 shape = SubResource("RectangleShape2D_kqcpd")
 
 [connection signal="body_entered" from="CollectionArea" to="." method="_on_collection_area_body_entered"]

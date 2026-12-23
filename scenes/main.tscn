@@ -3,9 +3,14 @@
 [ext_resource type="Script" uid="uid://bilyu8lqevjun" path="res://scripts/main.gd" id="1_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://byhntbkhsm137" path="res://scenes/santa.tscn" id="1_o5qli"]
 [ext_resource type="PackedScene" uid="uid://bmo6al77gb5sn" path="res://scenes/mince_pie.tscn" id="2_sugp2"]
+[ext_resource type="PackedScene" uid="uid://bi1jnwr34cuhl" path="res://scenes/gui.tscn" id="4_jyhfs"]
+[ext_resource type="Texture2D" uid="uid://b0v5yi4dp4foo" path="res://assets/floor.png" id="4_tbgi4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_k73sm"]
-size = Vector2(194, 20)
+size = Vector2(194, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a1rft"]
+size = Vector2(16, 160)
 
 [node name="Node2D" type="Node2D" unique_id=1120733846]
 script = ExtResource("1_0wfyh")
@@ -14,10 +19,26 @@ mince_pie = ExtResource("2_sugp2")
 [node name="Santa" parent="." unique_id=2121361129 instance=ExtResource("1_o5qli")]
 position = Vector2(41, 65)
 
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=90369928]
+[node name="Floor" type="StaticBody2D" parent="." unique_id=90369928]
 position = Vector2(175, 157)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=542063014]
-position = Vector2(1, 15)
+[node name="Floor" type="Sprite2D" parent="Floor" unique_id=1802666540]
+position = Vector2(-15, 10)
+texture = ExtResource("4_tbgi4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=542063014]
+position = Vector2(1, 11)
 scale = Vector2(2.56, 1)
 shape = SubResource("RectangleShape2D_k73sm")
+
+[node name="GUI" parent="." unique_id=1276919757 instance=ExtResource("4_jyhfs")]
+
+[node name="Walls" type="StaticBody2D" parent="." unique_id=1286148947]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Walls" unique_id=1818141035]
+position = Vector2(328, 80)
+shape = SubResource("RectangleShape2D_a1rft")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls" unique_id=55863539]
+position = Vector2(-8, 80)
+shape = SubResource("RectangleShape2D_a1rft")

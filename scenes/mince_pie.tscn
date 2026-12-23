@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bmo6al77gb5sn"]
 
 [ext_resource type="Texture2D" uid="uid://b36361c5q72m2" path="res://assets/mince_pie.png" id="1_eyroh"]
-[ext_resource type="Script" uid="uid://bhduumm7s0o25" path="res://scenes/mince_pie.gd" id="1_hatmb"]
+[ext_resource type="Script" uid="uid://bhduumm7s0o25" path="res://scripts/mince_pie.gd" id="1_hatmb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_k73sm"]
 size = Vector2(16, 12)

@@ -25,4 +25,5 @@ func _physics_process(delta: float) -> void:
 
 func _on_collection_area_body_entered(body: Node2D) -> void:
 	if body.is_in_group("mince_pie"):
+		Globals.mince_pies += 50000
 		body.queue_free()

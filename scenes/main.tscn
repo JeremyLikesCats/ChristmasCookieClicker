@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bmo6al77gb5sn" path="res://scenes/mince_pie.tscn" id="2_sugp2"]
 [ext_resource type="PackedScene" uid="uid://bi1jnwr34cuhl" path="res://scenes/gui.tscn" id="4_jyhfs"]
 [ext_resource type="Texture2D" uid="uid://b0v5yi4dp4foo" path="res://assets/floor.png" id="4_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://bnq0y68ixrysm" path="res://scenes/shop.tscn" id="6_tefeu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_k73sm"]
 size = Vector2(194, 28)
@@ -42,3 +43,5 @@ shape = SubResource("RectangleShape2D_a1rft")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Walls" unique_id=55863539]
 position = Vector2(-8, 80)
 shape = SubResource("RectangleShape2D_a1rft")
+
+[node name="Shop" parent="." unique_id=2131820488 instance=ExtResource("6_tefeu")]

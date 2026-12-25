@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://hojbswpbypxf"]
+
+[ext_resource type="Texture2D" uid="uid://26g36ye0ktv0" path="res://assets/upgrade_icons/moar_mince_pies.png" id="1_8678i"]
+[ext_resource type="Texture2D" uid="uid://cy7y28ibj1eck" path="res://assets/upgrades_box.png" id="1_tfxrb"]
+[ext_resource type="Texture2D" uid="uid://b7bca8iugdhh7" path="res://assets/mince_pie_8.png" id="3_2eado"]
+[ext_resource type="FontFile" uid="uid://cqm6usav2udtg" path="res://fonts/quaver.ttf" id="4_qtscu"]
+[ext_resource type="FontFile" uid="uid://bo12lvb5b0vcc" path="res://fonts/3x5_Block_Adjusted-Regular.ttf" id="5_2eado"]
+[ext_resource type="Texture2D" uid="uid://dq53uy37lne84" path="res://assets/buy_button.png" id="6_q07oq"]
+[ext_resource type="Texture2D" uid="uid://darlkkesimsj5" path="res://assets/buy_button_pressed.png" id="7_cnbxy"]
+[ext_resource type="Texture2D" uid="uid://b61rpaui5a8ht" path="res://assets/buy_button_hovered.png" id="8_28dkt"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h3uhb"]
+texture = ExtResource("1_tfxrb")
+texture_margin_left = 4.0
+texture_margin_top = 7.0
+texture_margin_right = 4.0
+texture_margin_bottom = 7.0
+
+[sub_resource type="Theme" id="Theme_a1rft"]
+default_font = ExtResource("5_2eado")
+default_font_size = 6
+
+[sub_resource type="LabelSettings" id="LabelSettings_k73sm"]
+font = ExtResource("4_qtscu")
+font_size = 8
+
+[sub_resource type="LabelSettings" id="LabelSettings_a1rft"]
+font = ExtResource("5_2eado")
+font_size = 6
+
+[node name="UpgradeBox" type="PanelContainer" unique_id=777628792]
+offset_right = 105.0
+offset_bottom = 34.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_h3uhb")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=411391999]
+layout_mode = 2
+
+[node name="Left" type="VBoxContainer" parent="HBoxContainer" unique_id=365658957]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="Icon" type="TextureRect" parent="HBoxContainer/Left" unique_id=1424556497]
+layout_mode = 2
+texture = ExtResource("1_8678i")
+stretch_mode = 5
+
+[node name="Level" type="RichTextLabel" parent="HBoxContainer/Left" unique_id=543932422]
+layout_mode = 2
+size_flags_vertical = 3
+theme = SubResource("Theme_a1rft")
+bbcode_enabled = true
+text = "[center]lvl10[/center]"
+fit_content = true
+autowrap_mode = 0
+
+[node name="Right" type="VBoxContainer" parent="HBoxContainer" unique_id=715044728]
+layout_mode = 2
+alignment = 1
+
+[node name="DisplayName" type="Label" parent="HBoxContainer/Right" unique_id=1067010824]
+layout_mode = 2
+text = "Moar Mince Pies"
+label_settings = SubResource("LabelSettings_k73sm")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/Right" unique_id=1378675700]
+layout_mode = 2
+
+[node name="Cost" type="HBoxContainer" parent="HBoxContainer/Right/HBoxContainer" unique_id=910640404]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CostIcon" type="TextureRect" parent="HBoxContainer/Right/HBoxContainer/Cost" unique_id=722707081]
+layout_mode = 2
+texture = ExtResource("3_2eado")
+
+[node name="CostAmount" type="Label" parent="HBoxContainer/Right/HBoxContainer/Cost" unique_id=1025274097]
+layout_mode = 2
+text = "10"
+label_settings = SubResource("LabelSettings_a1rft")
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/Right/HBoxContainer" unique_id=1173497257]
+layout_mode = 2
+theme_override_constants/margin_right = 2
+
+[node name="BuyButton" type="TextureButton" parent="HBoxContainer/Right/HBoxContainer/MarginContainer" unique_id=1503479541]
+layout_mode = 2
+texture_normal = ExtResource("6_q07oq")
+texture_pressed = ExtResource("7_cnbxy")
+texture_hover = ExtResource("8_28dkt")

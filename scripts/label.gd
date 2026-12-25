@@ -8,7 +8,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	self.text = format_number(Globals.mince_pies)
+	self.text = format_number(GameManager.mince_pies)
 	
 func format_number(num) -> String:
 	num = float(num)

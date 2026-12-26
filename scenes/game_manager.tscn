@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://yyxxxb2hcs3e"]
 
 [ext_resource type="Script" uid="uid://bq1iwkllghhv8" path="res://scripts/game_manager.gd" id="1_hwd4i"]
+[ext_resource type="Script" uid="uid://xfccb0rxycsn" path="res://upgrades.gd" id="2_udu3i"]
+[ext_resource type="Resource" uid="uid://c1u28ju7th8ep" path="res://upgrades/moar_mince_pies.tres" id="3_oo155"]
 
 [node name="GameManager" type="Node2D" unique_id=1888059373]
 script = ExtResource("1_hwd4i")
+continuous_upgrades = Array[ExtResource("2_udu3i")]([ExtResource("3_oo155")])

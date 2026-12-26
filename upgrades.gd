@@ -30,3 +30,6 @@ var current_cost: float:
 
 func on_purchased() -> void:
 	pass
+
+func apply_effect() -> void:
+	pass

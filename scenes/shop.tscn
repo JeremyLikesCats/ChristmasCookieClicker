@@ -3,9 +3,11 @@
 [ext_resource type="Texture2D" uid="uid://ibvouinm04uc" path="res://assets/close_button.png" id="1_1l46r"]
 [ext_resource type="Script" uid="uid://pjqdgjrxuhs6" path="res://scripts/shop.gd" id="1_032fp"]
 [ext_resource type="Texture2D" uid="uid://cm3872q44gcjo" path="res://assets/close_button_pressed.png" id="2_032fp"]
+[ext_resource type="PackedScene" uid="uid://hojbswpbypxf" path="res://scenes/upgrade_box.tscn" id="2_ajxib"]
 [ext_resource type="Texture2D" uid="uid://6lytx4njdd3i" path="res://assets/close_button_hovered.png" id="3_2fc2m"]
 [ext_resource type="Texture2D" uid="uid://dejoac8be5o6m" path="res://assets/tooltip.png" id="5_8r1wq"]
 [ext_resource type="FontFile" uid="uid://cqm6usav2udtg" path="res://fonts/quaver.ttf" id="6_ajxib"]
+[ext_resource type="Script" uid="uid://dbq80seh5680t" path="res://scripts/tooltip.gd" id="7_y6sft"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_k73sm"]
 texture = ExtResource("5_8r1wq")
@@ -26,6 +28,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_032fp")
+upgrade_box = ExtResource("2_ajxib")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1554237915]
 
@@ -38,13 +41,28 @@ texture_normal = ExtResource("1_1l46r")
 texture_pressed = ExtResource("2_032fp")
 texture_hover = ExtResource("3_2fc2m")
 
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer" unique_id=669203458]
+offset_right = 320.0
+offset_bottom = 180.0
+
+[node name="Left" type="VBoxContainer" parent="CanvasLayer/HBoxContainer" unique_id=2000383802]
+layout_mode = 2
+size_flags_horizontal = 2
+
+[node name="Right" type="VBoxContainer" parent="CanvasLayer/HBoxContainer" unique_id=355305969]
+layout_mode = 2
+size_flags_horizontal = 10
+
 [node name="Tooltip" type="PanelContainer" parent="CanvasLayer" unique_id=149024899]
 offset_right = 114.0
-offset_bottom = 32.0
+offset_bottom = 38.0
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_k73sm")
+script = ExtResource("7_y6sft")
 
 [node name="Description" type="RichTextLabel" parent="CanvasLayer/Tooltip" unique_id=1763397070]
 layout_mode = 2
+mouse_filter = 2
 theme = SubResource("Theme_k73sm")
 theme_override_constants/line_separation = 2
 text = "Lowers how frequently pies fall from the sky by 0.05s. (Max 0.5s)"

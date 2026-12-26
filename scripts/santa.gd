@@ -25,5 +25,5 @@ func _physics_process(delta: float) -> void:
 
 func _on_collection_area_body_entered(body: Node2D) -> void:
 	if body.is_in_group("mince_pie"):
-		GameManager.mince_pies += 50000
+		GameManager.mince_pies += GameManager.mince_pies_per_mince_pie
 		body.queue_free()

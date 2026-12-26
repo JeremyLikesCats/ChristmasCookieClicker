@@ -49,6 +49,7 @@ stretch_mode = 5
 [node name="Level" type="RichTextLabel" parent="HBoxContainer/Left" unique_id=543932422]
 layout_mode = 2
 size_flags_vertical = 3
+mouse_filter = 2
 theme = SubResource("Theme_a1rft")
 bbcode_enabled = true
 text = "[center]lvl10[/center]"
@@ -86,6 +87,7 @@ theme_override_constants/margin_right = 2
 
 [node name="BuyButton" type="TextureButton" parent="HBoxContainer/Right/HBoxContainer/MarginContainer" unique_id=1503479541]
 layout_mode = 2
+mouse_filter = 1
 texture_normal = ExtResource("6_q07oq")
 texture_pressed = ExtResource("7_cnbxy")
 texture_hover = ExtResource("8_28dkt")

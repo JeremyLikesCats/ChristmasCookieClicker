@@ -1,6 +1,5 @@
 extends Node2D
 
-const MINCE_PIE_TIME = 0.1
 var mince_pie_cooldown = 0
 
 const SPAWN_HEIGHT = -50
@@ -19,7 +18,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	mince_pie_cooldown += delta
-	if mince_pie_cooldown > MINCE_PIE_TIME:
+	if mince_pie_cooldown > GameManager.time_between_mince_pie:
 		spawn_mince_pie()
 		mince_pie_cooldown = 0
 
